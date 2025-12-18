@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pipe Calcas | Portafolio</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">PipeCalcas</div>
+</header>
+
+<section class="intro">
+  <img src="IMG/perfil.jpg.jpeg" alt="Pipe Calcas">
+  <h1>Diseño con actitud, calle y estilo propio</h1>
+  <p>Diseñador gráfico especializado en calcomanías personalizadas, branding y artes digitales.</p>
+</section>
+
+<section class="buttons">
+  <button onclick="toggleSection('portfolio')">Portafolio</button>
+  <button onclick="toggleSection('services')">Servicios</button>
+  <button onclick="toggleSection('contact')">Contacto</button>
+</section>
+
+<!-- PORTAFOLIO -->
+<section id="portfolio" class="content">
+  <h2>Portafolio</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="IMG/trabajo1.jpeg">
+      <p>Calcomanías personalizadas para motos</p>
+    </div>
+    <div class="card">
+      <img src="img/trabajo2.jpg">
+      <p>Branding e identidad visual</p>
+    </div>
+    <div class="card">
+      <img src="img/trabajo3.jpg">
+      <p>Logotipos y diseño gráfico</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="services" class="content">
+  <h2>Servicios</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Diseño de logos</h3>
+      <p>Creación de identidad visual profesional y personalizada.</p>
+    </div>
+    <div class="card">
+      <h3>Calcomanías personalizadas</h3>
+      <p>Diseños únicos para motos, carros y superficies.</p>
+    </div>
+    <div class="card">
+      <h3>Artes digitales</h3>
+      <p>Ilustración, retoque y diseño digital.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contact" class="content">
+  <h2>Contacto</h2>
+  <form>
+    <input type="text" placeholder="Nombre">
+    <input type="email" placeholder="Correo">
+    <textarea placeholder="Mensaje"></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Pipe Calcas | Portafolio profesional</p>
+</footer>
+
+<script>
+function toggleSection(id) {
+  const sections = document.querySelectorAll('.content');
+  sections.forEach(section => section.style.display = 'none');
+  document.getElementById(id).style.display = 'block';
+}
+</script>
+
+</body>
+</html>
